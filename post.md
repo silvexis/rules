@@ -41,15 +41,24 @@ Other times, your customers will send you down the wrong path by pointing out pr
 > Sacred cows make the best hamburger.
 > — Mark Twain
 
-There are no sacred cows — not your code, your business plan, your marketing strategy, or your product roadmap. If it isn't working, it goes.
+> Your most unhappy customers are your greatest source of learning.
+> — Bill Gates
 
-The dangerous part is knowing when that is. You could point to sales as the leading indicator, but even bad products can make money in the short term. By the time you are really hurting, it might be too late to change course. The real leading indicator is engagement — customers not using your product the way you expected, or your own team losing conviction. These are the early signals that something is wrong, and you need to be ready to act on them.
+There are no sacred cows — not your code, your business plan, your marketing strategy, or your product roadmap. If it isn't working, it goes. But knowing what isn't working takes an environment of high psychological safety, and to create one, you must also create an environment that seeks out feedback at every turn and is comfortable with negative feedback. You must be ready to listen without getting defensive and be mentally prepared if it is soul-crushing. You must learn to be very suspicious of positive feedback as well. The [5 Whys](https://en.wikipedia.org/wiki/5_Whys) can help you here, but it requires discipline. **This will not be easy, it takes practice, and you will not get it right on your first try.** You very likely will get defensive, you will look for the exit, and you might very well convince yourself right there to give up — don't!
 
-Act on data, not intuition. Are your customers using your features as often as you think they should be? Survey them. Measure what they actually do. When data and intuition disagree, trust the data until you have evidence to do otherwise. The most dangerous belief in any organization is that we know what our customers want. That belief persists long after it stops being true, because it is comfortable.
+My advice? Approach it as an out-of-body experience. You are not there, but your representative is, and they have no skin in the game. Their goal is to ask objective questions, get to the root of the issue, and learn as much as possible. You can be emotional later when it's time to empathize and understand where the feedback was coming from.
 
-Don't be afraid to throw your solution out the window when your customers aren't embracing it. The reflex will be to optimize it, market it harder, or wait for the market to catch up. That reflex kills companies. Use the [5 Whys](https://en.wikipedia.org/wiki/5_Whys) relentlessly. Commit to iteration (Rule 4), but don't confuse commitment to a direction with commitment to a specific solution. If the solution isn't working, change the solution. If the direction is wrong, change the direction. Nothing is sacred.
+So how do you know when you're done? For this, you have to use real data, not intuition. Are your customers using your features as often as you think they should be? Survey them to find out how they feel, and ask them how much time and effort your product saves them. Observe what they actually do. When data and intuition disagree, trust the data until you have evidence to do otherwise. The most dangerous belief in any organization is that we know what our customers want. That belief persists long after it stops being true, because it is comfortable.
 
-This also applies to competitive threats. Cloud providers, well-funded startups, and adjacent players will absolutely target anything of significant value you build. The counter to that is not a better moat. It is a relentless commitment to iteration driven by customer data. You can move faster than large incumbents — but only if you're willing to keep moving.
+This style of recursive refinement is even more critical in an era where cloud providers, well-funded startups, and adjacent players are eating the world. I'm often asked if I fear that the product I'm building will one day be threatened by AWS. While I have many reasons why CloudZero is in a better position to delight its customers and deliver functionality that Amazon won't, the real answer is, "_Of course they are going to compete with me if I create something of significant value!_" The counter to that competition is not a better moat. It is a relentless commitment to iteration driven by customer data. Believe it or not, you can move faster than AWS, but you cannot sit still. They (or someone else) will absolutely overtake you if you do.
+
+**Don't be afraid to throw your solution out the window when your customers aren't embracing it.**
+
+How do you know they aren't embracing it? You could point to sales as the ultimate indication, but even bad products can make money in the short term. By the time you are really hurting, it might be too late to change course. The leading indicator of product failure is a lack of engagement, both from customers and from your team. The problem for startups is that founders are hopeless optimists, they build passionate teams, and no one wants to accept they might be wrong. The reflex will be to optimize the solution, market it harder, or wait for the market to catch up. That reflex kills companies.
+
+To counter this, you must seek out and telegraph loudly to everyone you work with that you want critical feedback. When you get it, prove that you wanted it by resisting the urge to become defensive. If you aren't getting pushback, something is wrong; be highly suspicious of positive feedback that isn't backed by data. If product praise isn't complemented with actual product engagement, you are fooling yourself in the worst possible way.
+
+Commit to iteration (Rule 4), but don't confuse commitment to a direction with commitment to a specific solution. If the solution isn't working, change the solution. If the direction is wrong, change the direction. Nothing is sacred.
 
 # 3. Less is More
 
@@ -75,7 +84,7 @@ But why is less, more? This concept can be applied to almost all aspects of a bu
 
 Enforce this by pushing the team to devote a certain percentage of time every iteration to refactoring. Refactoring is also an excellent opportunity to remove features that don't delight. Be ruthless when refactoring and abandon the parts that your market won't care about; stay committed to the parts that delight. As Steve Jobs said, "**_Focus is about saying no_**."
 
-# 4. Commit and Iterate
+# 4. Commit then Iterate
 
 > Art is never finished, only abandoned.
 > — Leonardo da Vinci
@@ -101,9 +110,7 @@ If something you build has the great fortune of delighting someone, don't stop t
 
 Ego is the enemy of great work. It shows up everywhere — in the engineer who won't refactor their own code, in the leader who resents a team that moved without them, in the org that runs like five separate companies because no one wanted to give up ownership. If you want to build something great, ego has to go.
 
-To create an environment where your team can do its best work, you must not only be open to feedback but also seek it aggressively at every turn. Get comfortable with negative feedback. Be ready to listen without getting defensive, and be mentally prepared, even if it is soul-crushing. Be equally suspicious of positive feedback that isn't backed by data. As Bill Gates put it: "Your most unhappy customers are your greatest source of learning."
-
-This will not be easy; it takes practice, and you will not get it right on your first try. My advice is to approach uncomfortable feedback as an out-of-body experience. You are not there, but your representative is, and they have no skin in the game. Their goal is to ask objective questions, get to the root of the issue, and learn as much as possible. You can be emotional later when it's time to empathize and understand where the feedback was coming from.
+Nothing is Sacred (Rule 2) demands that you seek out critical feedback and follow the data wherever it leads. Ego is what stops teams from doing either — it hears hard feedback as an attack, and it defends a failing solution because _we_ built it. The discipline belongs to Rule 2; the humility to practice it belongs here.
 
 A team that has shed its ego observes more, debates better, and catches what any one person would miss. When the data points to an uncomfortable place, that's exactly when you have to be ready to act. The teams that can't do that aren't blocked by the data — they're blocked by ego.
 
@@ -157,7 +164,7 @@ This rule scales. When individuals own outcomes, teams become self-directing. Wh
 >
 > Less is More
 >
-> Commit and Iterate
+> Commit then Iterate
 >
 > We, Not I
 >

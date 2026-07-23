@@ -14,13 +14,13 @@ The original [5 Rules](previous-versions/dec-2019/README.md) were published in D
 - **We, Not I** — The original rules were silent on ego and collaboration. In practice, ego — individual and organizational — is the single most common reason teams fail to execute the other rules. Silos are just ego with an org chart.
 - **Own the Outcome** — "Wait for No One" was always about starting. But starting without accountability is just motion. This rule closes the loop: when you act, the result is yours.
 
-**Reordered:** The rules now follow a deliberate progression — WHY → Mindset → Discipline → Method → Culture → Action → Accountability — where each rule is the precondition for the next. "Nothing is Sacred" moved up to #2 (Mindset) and "Commit and Iterate" moved to #4 (Method) to reflect that you need the right mindset before you can commit to a direction.
+**Reordered:** The rules now follow a deliberate progression — WHY → Mindset → Discipline → Method → Culture → Action → Accountability — where each rule is the precondition for the next. "Nothing is Sacred" moved up to #2 (Mindset) and "Commit then Iterate" moved to #4 (Method) to reflect that you need the right mindset before you can commit to a direction.
 
 ## The Rules
 - Delight the Customer
 - Nothing is Sacred
 - Less is More
-- Commit and Iterate
+- Commit then Iterate
 - We, Not I
 - Wait for No One
 - Own the Outcome
@@ -41,7 +41,7 @@ Don't do what customers ask — solve what they actually need. The real problem 
 >
 >   — Mark Twain
 
-Act on data, not intuition. If it isn't working, it goes, no matter how much you love it. The leading indicator of failure is disengagement, not declining revenue; by the time sales drop, it's usually too late to change course. Don't be afraid to throw your solution out the window when customers aren't embracing it.
+Act on data, not intuition. If it isn't working, it goes, no matter how much you love it. Seek out critical feedback and telegraph loudly that you want it — if you aren't getting pushback, something is wrong — and be deeply suspicious of praise that isn't backed by actual engagement. The leading indicator of failure is disengagement, not declining revenue; by the time sales drop, it's usually too late to change course. Don't be afraid to throw your solution out the window when customers aren't embracing it.
 
 ### 3. Less is More
 
@@ -53,7 +53,7 @@ Act on data, not intuition. If it isn't working, it goes, no matter how much you
 
 Every line of code is a liability, every feature you don't ship is a problem you don't have, and every word you cut makes the ones that remain stronger. Doing less is harder than doing more. It requires ruthless focus and the willingness to say no repeatedly, without apology. Focus is about saying no.
 
-### 4. Commit and Iterate
+### 4. Commit then Iterate
 
 > Art is never finished, only abandoned.
 >
@@ -67,7 +67,7 @@ Make the decision, commit, then iterate relentlessly. Don't let perfect be the e
 >
 >   — Ken Blanchard
 
-Ego is the enemy of great work. Seek feedback aggressively, especially the kind that stings, and be deeply suspicious of praise that isn't backed by data. Silos are just ego with an org chart. Your win is my win. Your problem is my problem.
+Ego is the enemy of great work — it hears hard feedback as an attack and defends failing solutions because _we_ built them. Silos are just ego with an org chart. Your win is my win. Your problem is my problem.
 
 ### 6. Wait for No One
 
